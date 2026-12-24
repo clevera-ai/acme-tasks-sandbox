@@ -110,7 +110,7 @@ export default function ProjectDetail() {
               <button aria-label={`Delete saved filter ${f.name}`} className="rounded-r-full px-2 py-1 text-muted hover:bg-soft hover:text-ink" onClick={() => { act.removeSavedFilter(f.id); toast(`Deleted filter "${f.name}"`) }}>×</button>
             </span>
           ))}
-          <Button size="sm" disabled={!filtered} onClick={() => setSavingFilter(true)}>Save current filter</Button>
+          <Button size="sm" disabled={!filtered} onClick={() => setSavingFilter(true)}>Save this filter</Button>
         </div>
       )}
 

@@ -7,7 +7,7 @@
   "projects.create": "New workspace",
   "projects.exportCsv": "Export to spreadsheet",
   "tasks.heading": "Tasks",
-  "tasks.create": "Add task",
+  "tasks.create": "New task",
   "members.inviteHeading": "Add people",
   "members.inviteHint": "Add people by email and choose what they can do.",
   "members.inviteButton": "Add people",

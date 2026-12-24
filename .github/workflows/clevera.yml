@@ -1,0 +1,15 @@
+name: Clevera
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  read:
+    uses: clevera-ai/code-reader/.github/workflows/read.yml@v1
+    with:
+      source: cvs_m0z6tkzivddehczh
+    secrets:
+      openai-api-key: ${{ secrets.OPENAI_API_KEY }}
